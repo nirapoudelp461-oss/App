@@ -1,0 +1,6 @@
+[
+  "tests/test_archive.py::test_zip_extract",
+  "tests/test_archive.py::test_zip_slip_rejected",
+  "tests/test_filesystem.py::test_workspace_and_file_roundtrip",
+  "tests/test_filesystem.py::test_workspace_isolation"
+]

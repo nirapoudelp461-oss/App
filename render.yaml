@@ -1,0 +1,27 @@
+services:
+  - type: web
+    name: mytermux
+    runtime: docker
+    plan: starter
+    healthCheckPath: /health
+    disk:
+      name: mytermux-data
+      mountPath: /var/data
+      sizeGB: 10
+    envVars:
+      - key: WORKSPACE_ROOT
+        value: /var/data/workspaces
+      - key: ENABLE_TERMINAL
+        value: "false"
+      - key: SINGLE_USER_MODE
+        value: "false"
+      - key: FIREBASE_API_KEY
+        sync: false
+      - key: FIREBASE_AUTH_DOMAIN
+        value: tempmail-57378.firebaseapp.com
+      - key: FIREBASE_PROJECT_ID
+        value: tempmail-57378
+      - key: FIREBASE_DATABASE_URL
+        value: https://tempmail-57378-default-rtdb.firebaseio.com
+      - key: FIREBASE_SERVICE_ACCOUNT_JSON
+        sync: false
